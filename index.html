@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <h1>茶の魔腳飲料店 點餐系統</h1>
+
+<!-- 跑馬燈：用 setInterval 每 2 秒換一則 -->
+<div id="news"></div>
+
+<h2>菜單</h2>
+<div id="menu"></div>
+
+<h2>客製化</h2>
+<form id="opt">
+  甜度：
+  <select name="sugar">
+    <option value="1">全糖</option>
+    <option value="2">半糖</option>
+    <option value="3">微糖</option>
+    <option value="4">無糖</option>
+  </select>
+  冰塊：
+  <select name="ice">
+    <option value="1">正常冰</option>
+    <option value="2">少冰</option>
+    <option value="3">去冰</option>
+  </select>
+  <input type="checkbox" name="big"> 大杯（+10元）
+</form>
+
+<h2>購物車</h2>
+<div id="cart">還沒有點飲料</div>
+<p id="total"></p>
+
+<button type="button" onclick="removeLast()">刪除最後一杯</button>
+<button type="button" onclick="clearCart()">全部清空</button>
+<button type="button" id="payBtn">結帳</button>
+
+<p id="result"></p>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
